@@ -1,0 +1,6 @@
+flights.parquet
+*.csv
+*.bz2
+*.zip
+__pycache__/
+.env
